@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santanu Shaw</title>
+    <!-- Font from google fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <div class="container">
+        <video loop autoplay muted playsinline class="background-video">
+            <source src="videos/galaxy.mp4" type="video/mp4">
+        </video>
+    </div>
+    <!-- Loading screen -->
+       <div class="loader">
+            <div class="loader-text">Loading.....</div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div> 
+            </div>
+        </div>
+    <!-- Navigation Bar -->
+ <nav class="nav-container">
+    <div class="logo">Santanu Shaw</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+    <!-- <div style="display: flex; align-items: center;">
+            <div class="theme-toggle" ID="theme-toggle">
+                <span class="theme-toggle-icon moon">🌙</span>
+                <span class="theme-toggle-icon sun active">☀️</span>
+            </div>
+        </div> -->
+    </div> 
+        <div class="menu-toggle " id="menuToggle">
+         <span></span>
+         <span></span>
+         <span></span>
+        </div>
+ </nav>
+    <!-- mobile menu -->
+    <div class="mobile-menu " id="mobile-menu">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+    <!-- HERO SECTION -->
+<section id="home" class="hero autoBlur " text-align="left">
+    <div class="hero-bg" ></div>
+
+        <div class="hero-content" >
+            <h1 class="hero-title autoDisplay gradient">Santanu Shaw</h1>
+            <h2 class="hero-subtitle">Web Developer</h2>
+            <p class="hero-description">Crafting seamless web experiences with code and creativity.</p>
+
+            <a href="#projects" class="cta-button">View My Work</a>
+        
+        <div class="box-icons">
+          <a href="#"><i class="bi bi-youtube"></i></a>
+           <a href="#"><i class="bi bi-instagram"></i></a>
+             <a href="#"><i class="bi bi-linkedin"></i></a>
+             <a href="#"><i class="bi bi-github"></i></a>
+           <a href="#"><i class="bi bi-facebook"></i></a>
+             <a href="#"><i class="bi bi-twitter"></i></a>
+     </div>
+    </div>
+        <img src="images/santanu_png1.png" alt="Hero Image" class="hero-image">
+</section>
+<section class="info-section autoBlur " style="text-align: center;" id="about">
+            <h1 class="section-title autoDisplay">Hello,There👋</h1>
+            <div class="info-cards fadein-left">
+                <div class="card autoDisplay">
+                    <img src="images/grid1.png" alt="">
+                    <h1>Hi there, I'm Santanu</h1>
+                    <p>Your neighborhood Coder. I am learning the absolute Modern skills in both frontend and backend development, creating dynamic and responsive websites.</p>
+                
+                    
+                </div>
+
+                <div class="card autoDisplay">
+                    <h1>My studies</h1>
+                    <p>I am currently pursuing my degree in Computer Science and Engineering at NSU.</p>
+                
+                    <img src="images/anime-study.jpg" alt="">
+                </div>
+
+                
+                <div class="card autoDisplay">
+                    <h1> Coding For fun 😁</h1>
+                    <p>I love making cool stuff. I enjoy exploring new technologies, and enhancing my skills.</p>
+                    <p>Giving the software industry a modern touch is what I strive for.</p>
+                
+                    <img src="images/grid4.png" alt="">
+                </div>
+            </div>
+</section>
+
+<section class="my-project autoBlur" id="projects" >
+            <h1 class="section-title autoDisplay">My Projects 👨‍💻</h1>
+            <div class="project-card autoDisplay">
+                <div class="project-vidbox autoBlur">
+                    <video loop id="projectVideo2" src="videos/portfolio1.mp4"></video>
+                </div>
+                <div class="project-info fadein-left">
+                    <h1> Modern <span class="gradient">Portfolio</span> Website </h1>
+                    <p>Welcome to my portfolio website. it is my first portfolio project with modern dynamic vibe. Hope you will like it.</p>
+                    <button><i class='bx bx-link-external' ></i> Website</button>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-vidbox autoBlur">
+                    <video loop id="projectVideo1" src="videos/project2.mp4"></video>
+                </div>
+                <div class="project-info fadein-left">
+                    <h1>E-commerce <span class="gradient">Website</span>  Design</h1>
+                    <p>Welcome to my 1st ever made e-commerce website. It is for buying Dream cars. Hope you will like it.</p>
+                    <button><i class='bx bx-link-external' ></i> Website</button>
+                </div>
+            </div>
+</section>
+<section class="skills-section autoBlur fadein-left" id="skills">
+    <h1 class="skill-title autoDisplay ">My Skills 💪🛠️</h1>
+       <div class="skills-box">
+       
+        <div class="designer autoDisplay">
+            <h1 class="gradient">Designer <i class="bi bi-laptop"></i></h1>
+            <p> I have experties in HTML, CSS, JavaScript, and React.js for creating visually appealing and user-friendly web interfaces.
+                figma and adobe xd are my go-to tools for crafting intuitive and engaging designs.</p>
+        </div>
+
+
+        <div class="coder autoDisplay">
+            <h1 class="gradient">Coder <i class="bi bi-code-square"></i></h1>
+            <p> Skilled in backend technologies like Django, Node.js, Express.js, and databases such as MongoDB and SQL to build robust and scalable web applications.
+                Proficient in version control using Git and GitHub for efficient collaboration and code management.</p>
+        </div>
+    
+       </div>
+       <div class="skill-cards autoDisplay">
+         <div class="skill-card-frontend">
+            <h2>Frontend Development</h2>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>React.js</li>
+            </ul>
+        </div>
+        <div class="skill-card-backend">
+            <h2>Backend Development</h2>
+            <ul>
+                <li>Node.js</li>
+                <li>Express.js</li>
+                <li>MongoDB</li>
+                <li>SQL</li>
+            </ul>
+        </div>
+    </div>
+    <div class="slider fadein-left" reverse="true" 
+      style="
+        --width: 100px;
+        --height: 100px;
+        --quantity: 7;">
+        <div class="list">
+            <div class="item" style="--position: 0;"><img src="images/10.png" alt="HTML"></div>
+            <div class="item" style="--position: 1;"><img src="images/css.png" alt="CSS"></div>
+            <div class="item" style="--position: 2;"><img src="images/12.png" alt="JavaScript"></div>
+            <div class="item" style="--position: 3;"><img src="images/11.png" alt="React.js"></div>
+            <div class="item" style="--position: 4;"><img src="images/6.png" alt="Node.js"></div>
+            <div class="item" style="--position: 5;"><img src="images/5.png" alt="MongoDB"></div>
+            <div class="item" style="--position: 6;"><img src="images/7.png" alt="Git"></div>
+        </div>
+    </div>
+        
+
+</section>
+ <section class="contact-section fadein-left" id="contact">
+            <h1 class="contact-section-title autoDisplay">Let's talk😊</h1>
+
+            <div class="social-box autoBlur">
+                <a href="#"><i class="bi bi-telephone"></i> +91 8102759779</a>
+                <a href="#"><i class="bi bi-telegram"></i> Contact Example.com</a>
+                <a href="#"><i class="bi bi-linkedin"></i> Contact Example.com</a>
+                <div class="social-icons">
+                    <a href="#"><i class="bi bi-youtube"></i></a>
+                    <a href="#"><i class="bi bi-twitter"></i></a>
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+                </div>
+            </div>
+
+            <div class="contact-box autoBlur">
+                <p>Wheter you're looking to build a new website, improve your existing platform, or bring a unique project to file. i'm here to help.</p>
+            
+                <p>Full Name</p>
+                <input placeholder="Your Full name" type="full name">
+
+                <p>Email Address</p>
+                <input placeholder="Your Email" type="Contact">
+
+                <p>Your Message</p>
+                <input  class="input-message" type="contact" placeholder="shaire your thoughts...">
+
+                <button>Send Message <i class="bi bi-send"></i></button>
+            </div>
+        
+ </section> 
+ <div class="scroll-to-top" id="scrollToTop">
+   <a href="#top"><i class="bi bi-arrow-up-short"></i></a>
+ </div>
+<footer class="footer">
+    <div class="footer-content">
+        <p>© 2025, Made with ❤️ by Santanu007</p>
+        <div class="box-icons">
+            <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="#" aria-label="GitHub"><i class="bi bi-github"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        </div>
+    </div>
+</footer>
+
+    <!-- GSAP Plugins -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="app.js"></script>
+</body>
+</html>
